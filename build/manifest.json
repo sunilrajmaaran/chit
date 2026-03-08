@@ -1,0 +1,24 @@
+{
+  "short_name": "ChitTracker",
+  "name": "Chit Fund Tracker",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f0c040",
+  "background_color": "#0f1117",
+  "orientation": "portrait",
+  "description": "Track your chit fund payments, members and payouts"
+}
